@@ -1,0 +1,99 @@
+body{
+    background-color: rgb(230, 233, 235);
+    width: 70%;
+    margin: 2% 10%;
+}
+.chat{
+    position: absolute;
+    box-sizing: border-box;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    flex-direction: column;
+    column-gap: 1%;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    position: relative;
+    box-sizing: border-box;
+    display: flex;
+    width: 100%;
+    height: 20%;
+    margin: 0;
+    padding: 2%;
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+
+p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    width: 800px;
+    height: 70%;
+    box-sizing: border-box;
+    text-align: left;
+    line-height: 1.25;
+    letter-spacing: 1.5;
+    padding: 3%;
+    margin: 1% 2%;
+}
+img{
+    position: relative;
+    top: 0%;
+    left: 1%;
+    max-height: 100%;
+    width: 10%;
+    height: 10%;
+    
+}
+li{
+    font-family: Arial, Helvetica, sans-serif;
+    position: relative;
+    left: 5%;
+    font-size: 18px;
+    font-weight: 300;
+    list-style: none;
+    line-height: 1.5;
+    letter-spacing: 1;
+
+}
+ul{
+    position: absolutes;
+    left: 0%;
+    top: 100%;
+    width: 20%;
+    height: 20%;
+    margin-left: -4%;
+}
+
+.anie{
+    background-color: rgb(218, 134, 145);
+    border: 2px solid rgb(226, 120, 134);
+    border-radius: 20px 20px 20px 0;
+}
+.john{
+    background-color: rgb(127, 199, 221);
+    border: 2px solid rgb(92, 183, 211);
+    border-radius: 20px 20px 0 20px;
+}
+.box:nth-child(2n+1){
+    position: relative;
+    margin-left: 4%;
+    text-align: right;
+    
+
+}
+.box:nth-child(2n){
+    position: relative;
+    margin-left: 53%;
+    text-align: left;
+}
+li:last-child{
+    color: rgb(102, 104, 105);
+    font-size: 14px;
+    font-weight: 300;
+}
